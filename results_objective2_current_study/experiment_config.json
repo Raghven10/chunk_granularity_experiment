@@ -1,0 +1,60 @@
+{
+  "run_mode": "objective2_current_study_300doc",
+  "seed": 42,
+  "sampled_documents_target": 300,
+  "dataset": "QASPER v0.3 train",
+  "chunk_sizes": [
+    64,
+    128,
+    256,
+    384
+  ],
+  "strategies": [
+    "fixed",
+    "recursive",
+    "semantic"
+  ],
+  "min_fill_ratio": 0.5,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "max_model_tokens": 512,
+  "top_k": 10,
+  "token_budgets": [
+    384,
+    768,
+    1536
+  ],
+  "overlap_tokens": 0,
+  "primary_relevance_threshold": 0.25,
+  "relevance_sensitivity": [
+    0.5,
+    1.0
+  ],
+  "data_path": "/Users/rkjha/Desktop/Paper-1/experiments/data/qasper-train-v0.3.json",
+  "n_documents": 300,
+  "n_eligible_documents": 845,
+  "n_mapped_queries": 738,
+  "n_documents_with_mapped_queries": 294,
+  "n_chunk_rows": 226595,
+  "n_ranking_rows": 177120,
+  "n_conditions": 12,
+  "device": "mps",
+  "primary_outcomes": [
+    "nDCG@10",
+    "EvidenceRecall@768tokens"
+  ],
+  "secondary_outcomes": [
+    "Recall@10",
+    "MRR@10",
+    "EvidenceRecall@384tokens",
+    "EvidenceRecall@1536tokens"
+  ],
+  "phase_seconds": {
+    "dataset_load_and_parse_seconds": 0.43207760699988285,
+    "evidence_alignment_audit_seconds": 0.6488192410006377,
+    "model_initialization_seconds": 7.765088309000021,
+    "partitioning_and_sentence_embedding_seconds": 1117.669651184,
+    "dense_and_bm25_retrieval_seconds": 3206.4093357700003,
+    "retrieval_metric_computation_seconds": 67.7293432990009,
+    "statistical_analysis_seconds": 4.048242012999253
+  }
+}

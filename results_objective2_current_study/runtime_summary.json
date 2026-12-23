@@ -1,0 +1,15 @@
+{
+  "run_mode": "objective2_current_study_300doc",
+  "total_seconds": 4404.702557423001,
+  "device": "mps",
+  "phase_seconds": {
+    "dataset_load_and_parse_seconds": 0.43207760699988285,
+    "evidence_alignment_audit_seconds": 0.6488192410006377,
+    "model_initialization_seconds": 7.765088309000021,
+    "partitioning_and_sentence_embedding_seconds": 1117.669651184,
+    "dense_and_bm25_retrieval_seconds": 3206.4093357700003,
+    "retrieval_metric_computation_seconds": 67.7293432990009,
+    "statistical_analysis_seconds": 4.048242012999253
+  },
+  "timing_method": "sum of measured phases; full dense and BM25 ranking phase retained when using completed ranking checkpoints"
+}

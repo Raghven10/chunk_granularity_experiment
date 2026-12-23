@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "sampled_papers": 300,
+  "eligible_papers": 845,
+  "annotated_questions": 786,
+  "mapped_questions": 738,
+  "mapped_papers": 294,
+  "chunk_rows": 226595,
+  "token_cap_violations": 0,
+  "ranking_rows": 177120,
+  "top10_groups": 17712,
+  "query_metric_rows": 17712,
+  "conditions": 12,
+  "summary_rows": 24,
+  "paired_contrasts": 792,
+  "omnibus_tests": 12,
+  "max_evidence_recall_768": 1.0,
+  "all_retrieved_chunk_source_ids_verified": true
+}
